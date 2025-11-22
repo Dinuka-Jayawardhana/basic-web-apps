@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="store.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">MOS Burgers</div>
+            <ul class="nav-links">
+                <li><a class="active" href="login.html">Home</a></li>
+                <li><a href="store.html">Store Management</a></li>
+                <li><a href="order.html">Order Management</a></li>
+                <li><a href="customer.html">Customer Management</a></li>
+            </ul>
+
+            <button class="add-item-btn" id="add-item-button" onclick="showAddItemForm()">
+                <img src="img/icons/add.png" class="add-btn-icon"> 
+            </button>
+            
+            <div class="search-container">
+                <input type="text" placeholder="Search your food..." class="search-input" id="search-bar-text" list="category-list">
+                <datalist id="category-list">
+                    <option value="burger">
+                    <option value="submarine">
+                    <option value="fries">
+                    <option value="pasta">
+                    <option value="chicken">
+                    <option value="beverages">
+                </datalist>
+            </div>
+            <button class="search-button" id="btnSearch" onclick="searchItem() "><i class="fa fa-search"></i> Search</button>
+        </nav>
+    </header>
+
+
+    
+    
+
+    <div class="table1-container">
+            <table border="0" class="table1">
+                <tr>
+                    <th colspan="2"><h1>Add Items to the List</h1></th>
+                </tr>
+                <tr>
+                    <td>Item Code</td>
+                    <td><input type="text" placeholder="Item Code" id="sendCode" required></td>
+                </tr>
+
+                <tr>
+                    <td>Item Name</td>
+                    <td><input type="text" placeholder="Item Name" id="sendName" required></td>
+                </tr>
+
+                <tr>
+                    <td>Price</td>
+                    <td><input type="text" placeholder="Price" id="sendPrice" required></td>
+                </tr>
+
+                <tr>
+                    <td>Discount</td>
+                    <td><input type="text" placeholder="Discount" id="sendDiscount" required></td>
+                </tr>
+
+                <tr>
+                    <td>EXP Date</td>
+                    <td><input type="date" placeholder="EXP Date" id="sendEXPDate" required></td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">
+                        <h3>Select a Category:</h3>
+                        <input type="radio" name="category" id="burger" value="Burger">
+                        <label for="burger">Burger</label><br>
+
+                        <input type="radio" name="category" id="submarine" value="Submarine">
+                        <label for="submarine">Submarine</label><br>
+
+                        <input type="radio" name="category" id="fries" value="Fries">
+                        <label for="fries">Fries</label><br>
+
+                        <input type="radio" name="category" id="pasta" value="Pasta">
+                        <label for="pasta">Pasta</label><br>
+
+                        <input type="radio" name="category" id="chicken" value="Chicken">
+                        <label for="chicken">Chicken</label><br>
+                            
+                        <input type="radio" name="category" id="beverages" value="Beverages">
+                        <label for="beverages">Beverages</label><br>
+                    </td>
+                    
+                </tr>
+
+                <tr>
+                    <td colspan="3" style="text-align: center;">
+                        <div class="button-group">
+                            <input type="button" value="Save" class="btn-save" onclick="sendData()">
+                            <input type="button" value="Clear" class="btn-clear" onclick="clearForm()">
+                            <input type="button" value="Cancel" class="btn-cancel" onclick="cancelAddItemForm()">
+                        </div>
+                    </td>
+                </tr>
+
+
+            </table>
+    </div>
+    <br>
+
+    <div id="tableContainer" class="table2-container">
+        <table border="1" id="tblCustomer" class="table2">
+        </table>
+    </div>
+
+    <div class="cart">
+        <div id="loadCart"></div>
+        <h2><i class="fa fa-shopping-cart" style="font-size:25px;color:black"> &nbsp; </i>Your Cart</i></h2>
+        <hr>
+        <div class="cart-table-container">
+            <table border="1" id="tableSelectedItem"></table>
+        </div>
+
+        <label id="totalLabel" class="lblTotal"></label><br> 
+        <input type="button" value="Check Out" class="checkout-btn" onclick="Checkout()">
+    </div>
+
+    <div class="overlay"></div>
+
+    <div class="checkoutSection">
+        <span class="closeIcon" onclick="closeCheckout()">&times;</span>
+        <h1>MOS Burgers</h1>
+        <p>12/11 Galle Road, Colombo 7</p>
+        <p>Tel - 07922319</p>
+        <p>Order ID: <span id="orderId">OD0001</span></p>
+        <p>Date: <span id="currentDate"></span></p>
+        <p>Time: <span id="currentTime"></span></p>
+
+        
+        <div class="customerInputs">
+            <h3>Customer Name</h3><input type="text" id="customerName" placeholder="Customer Name" required><br>
+            <h3>Customer ID</h3><input type="text" id="customerID" placeholder="Phone number" required >
+        </div>
+
+        <table class="checkoutTable" border="1"></table>
+        
+        <div class="buttonContainer">
+            <button class="confirmOrderButton" onclick="confirmOrder()">Confirm Order</button>
+            <button class="closeButton" onclick="closeCheckout()">Close</button>
+        </div>
+
+    </div>
+    
+
+    <script src="store.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+
+</body>
+</html>

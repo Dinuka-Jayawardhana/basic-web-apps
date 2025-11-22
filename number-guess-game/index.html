@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="background">
+    <div id="box01">
+        <h1 class="topic">Guess Your Number</h1>
+        <table class="position">
+            <tr>
+                <td><input type="text" id="txtSend" class="txtbox" placeholder="Enter a value 0 to 100"></td>
+                <td> <input type="button" value="Gess" onclick="GuessSendText() " class="btn"></td>
+            </tr>
+            <tr>
+                <td colspan="2"><h1 id="printResult" class="result">Start the Game</h1></td>
+            </tr>
+            <tr>
+                <td><h2 class="round">Round</h2></td>
+                <td><h2 id="count">0</h2></td>
+            </tr>
+            <tr>
+                <td><h2 class="round">Winnings</h2></td>
+                <td><h2 id="winning">0</h2></td>
+            </tr>
+            <tr>
+                <td><h2 class="round">Losses</h2></td>
+                <td><h2 id="losses">0</h2></td>
+            </tr>
+            <tr>
+                <td colspan="2" class="round">
+                    <input type="button" value="Restart" onclick="restartGame()" class="btn2">
+                </td>
+            </tr>
+        </table>
+        <img src="img/man_image.png" class="innerimaage">
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

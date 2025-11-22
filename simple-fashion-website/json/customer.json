@@ -1,0 +1,142 @@
+[
+    {
+        "id": 1,
+        "name": "Dinuka",
+        "address": "Panadura",
+        "salary": 75000,
+        "password": 123
+    },
+    {
+        "id": 2,
+        "name": "Nipun",
+        "address": "Galle",
+        "salary": 85000,
+        "password": 1234
+    },
+    {
+        "id": 3,
+        "name": "Sahan",
+        "address": "Kandy",
+        "salary": 92000,
+        "password": 2345
+    },
+    {
+        "id": 4,
+        "name": "Thisara",
+        "address": "Colombo",
+        "salary": 68000,
+        "password": 5678
+    },
+    {
+        "id": 5,
+        "name": "Yasiru",
+        "address": "Kurunegala",
+        "salary": 79000,
+        "password": 3456
+    },
+    {
+        "id": 6,
+        "name": "Hashan",
+        "address": "Negombo",
+        "salary": 81000,
+        "password": 6789
+    },
+    {
+        "id": 7,
+        "name": "Ravindu",
+        "address": "Matara",
+        "salary": 74000,
+        "password": 4321
+    },
+    {
+        "id": 8,
+        "name": "Isuru",
+        "address": "Nuwara Eliya",
+        "salary": 90500,
+        "password": 8765
+    },
+    {
+        "id": 9,
+        "name": "Pasindu",
+        "address": "Anuradhapura",
+        "salary": 99000,
+        "password": 1111
+    },
+    {
+        "id": 10,
+        "name": "Thilina",
+        "address": "Ratnapura",
+        "salary": 76500,
+        "password": 2222
+    },
+    {
+        "id": 11,
+        "name": "Kavindu",
+        "address": "Badulla",
+        "salary": 80000,
+        "password": 3333
+    },
+    {
+        "id": 12,
+        "name": "Chamika",
+        "address": "Gampaha",
+        "salary": 83500,
+        "password": 4444
+    },
+    {
+        "id": 13,
+        "name": "Lasith",
+        "address": "Hambantota",
+        "salary": 72000,
+        "password": 5555
+    },
+    {
+        "id": 14,
+        "name": "Nadeesha",
+        "address": "Kalutara",
+        "salary": 91000,
+        "password": 6666
+    },
+    {
+        "id": 15,
+        "name": "Amila",
+        "address": "Polonnaruwa",
+        "salary": 97000,
+        "password": 7777
+    },
+    {
+        "id": 16,
+        "name": "Sandun",
+        "address": "Trincomalee",
+        "salary": 78500,
+        "password": 8888
+    },
+    {
+        "id": 17,
+        "name": "Lakshan",
+        "address": "Jaffna",
+        "salary": 88000,
+        "password": 9999
+    },
+    {
+        "id": 18,
+        "name": "Madushan",
+        "address": "Batticaloa",
+        "salary": 84500,
+        "password": 1010
+    },
+    {
+        "id": 19,
+        "name": "Vimukthi",
+        "address": "Monaragala",
+        "salary": 69500,
+        "password": 2020
+    },
+    {
+        "id": 20,
+        "name": "Dasun",
+        "address": "Mullaitivu",
+        "salary": 93000,
+        "password": 3030
+    }
+]

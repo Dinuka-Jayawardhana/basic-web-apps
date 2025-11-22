@@ -1,0 +1,564 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #333;
+  padding: 0 20px;
+  height: 60px;
+
+  position: fixed;   
+  top: 0;            
+  left: 0;
+  right: 0;
+  z-index: 9999;    
+}
+
+.logo {
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  margin: 0 10px;
+}
+
+.nav-links a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.nav-links a:hover {
+  background-color: #04AA6D;
+}
+
+.active {
+  background-color: #04AA6D;
+}
+
+
+
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto; 
+    margin-right: 20px; 
+}
+
+.search-input {
+    width: 230px;
+    padding: 8px 15px;
+    border: 2px solid #04AA6D;
+    border-radius: 30px;
+    outline: none;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.search-input:focus {
+    border-color: #2ecc71;
+    background-color: #f0fdf4;
+}
+
+.search-button {
+    padding: 8px 20px;
+    border-radius: 30px;
+    background-color: #04AA6D;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-right: 30px; 
+}
+
+
+.search-button:hover {
+    background-color: #2ecc71;
+}
+
+.search-button i {
+    margin-right: 8px;
+}
+
+.add-item-btn {
+    margin-right: 40px; 
+    background: #2ecc71;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    
+}
+
+.add-item-btn:hover {
+  background: linear-gradient(135deg, #2ecc71, #04AA6D);
+  transform: scale(1.05);
+}
+
+
+.add-btn-icon {
+  width: 30px;              
+  height: 30px;
+  margin-right: 8px;        
+  vertical-align: middle;   
+}
+
+
+
+.table1-container {
+    display: none; 
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, calc(-50% + 24px)); /* Moves it 12px down */
+    width: 400px;
+    z-index: 1000;
+}
+
+
+
+
+.table1 {
+    border-collapse: collapse;
+    width: 400px;
+    background-color: #5c9205;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+.table1 th, .table1 td {
+    padding: 12px 16px;
+    text-align: left;
+}
+
+.table1 th {
+    background-color: #048254;
+    color: black;
+    text-align: center;
+}
+
+.table1 h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.table1 input[type="text"] {
+    width: 90%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.table1 input[type="radio"] {
+    margin-right: 8px;
+}
+
+
+
+@media (max-width: 700px) {
+    .table1 {
+        width: 90%;
+    }
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.button-group input[type="button"] {
+    padding: 12px 20px;
+    width: 120px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, opacity 0.3s ease;
+}
+
+.btn-save {
+    background-color: #04452d; 
+    color: white;
+}
+
+.btn-clear {
+    background-color: #ec1607; 
+    color: white;
+}
+
+.btn-cancel {
+    background-color: rgb(76, 71, 71);
+    color: white;
+}
+
+
+
+.btn-save:hover {
+    background-color: #0b250c;
+}
+
+.btn-clear:hover {
+    background-color: #ac0404;
+}
+
+.btn-cancel:hover {
+    background-color: #292626;
+}
+
+
+
+.table2 {
+    width: 70%;
+    border-collapse: collapse;
+    margin: 60px 0;
+    font-size: 20px;
+    text-align: left;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.table2 th, .table2 td {
+    padding: 12px 16px;
+    border: 1px solid #ddd;
+}
+
+.tblTopic1 {
+    background-color: #4CAF50;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.tblTopic2{
+    background-color: #9fa99f;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+.table2 tr:nth-child(even) {
+    background-color: #f7ebeb;
+}
+
+.table2 tr:hover {
+    background-color: #f1f1f1;
+    cursor: pointer;
+}
+
+.btnUpdate, .btnDelete {
+    display: inline-flex;             
+    align-items: center;             
+    border: none;                    
+    padding: 8px 12px;               
+    cursor: pointer;                 
+    border-radius: 4px;              
+    font-size: 14px;                 
+    color: white;                    
+    margin-right: 5px;               
+    white-space: nowrap;             
+}
+
+.btnUpdate {
+    background-color: #4CAF50;       
+}
+
+.btnUpdate:hover {
+    background-color: #45a049;       
+}
+
+.btnDelete {
+    background-color: #f44336;       
+}
+
+.btnDelete:hover {
+    background-color: #d32f2f;       
+}
+
+.btnUpdate i, .btnDelete i {
+    margin-left: 5px;   
+    font-size: 16px;    
+}
+
+
+
+.cart {
+  position: fixed;        
+  top: 80px;              
+  right: 20px;
+  height: 600px;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: rgb(245, 245, 151);
+  color: black;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  z-index: 900;
+  overflow-y: auto;      
+}
+
+.cart table {
+  display: block;
+  height: 400px;             
+  width: 100%;                
+  overflow-y: auto;           
+  overflow-x: auto;           
+  background-color: #f7faf9;
+  color: black;
+}
+
+
+.lblTotal {
+  position: absolute;
+  top: 510px;
+  height: 10px;
+  width: 360px;
+  padding: 13px 20px;
+  background-color: yellow;
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.checkout-btn {
+  margin-top: auto;     
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.cart hr {
+  border: none;
+  height: 3px;       
+  background-color: black;
+  margin: 2px 0;    
+}
+
+
+
+.add-to-cart-btn {
+  background-color: #aa85dc;
+  color: black;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 5px; 
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+
+  display: flex;            
+  align-items: center;      
+  justify-content: center;  
+  gap: 3px;                 
+
+  white-space: nowrap;      
+}
+
+.add-to-cart-btn:hover {
+  background-color: #03995e;
+}
+
+
+
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(63, 61, 61, 0.5);
+    z-index: 999;
+}
+
+
+.checkoutSection {
+    display: none;
+    position: fixed;
+    top: 10%; left: 30%;
+    width: 40%;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    z-index: 1000;
+    border-radius: 10px;
+    overflow-y: auto; 
+}
+
+
+.customerInputs {
+    margin-bottom: 10px;
+    max-width: 800px;  
+    display: flex;     
+    gap: 15px;         
+}
+
+.customerInputs input[type="text"] {
+    flex: 1;
+    min-width: 0;
+    padding: 5px 8px;   
+    font-size: 14px;     
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    transition: border-color 0.3s ease;
+    height: 30px;        
+}
+
+.customerInputs input[type="text"]:focus {
+    border-color: #4CAF50;
+    outline: none;
+}
+
+
+.checkoutTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 16px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    max-height: 250px;  
+    overflow-y: auto;
+    display: block; 
+}
+
+.checkoutTable thead {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.checkoutTable th, .checkoutTable td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+.checkoutTable tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.checkoutTable tr:hover {
+    background-color: #ddd;
+}
+
+.checkoutTable tr:last-child {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+}
+
+.buttonContainer {
+    display: flex;
+    justify-content: center;  
+    gap: 20px;                
+    margin-top: 15px;
+}
+
+.closeButton, .confirmOrderButton {
+    align-items: center;
+    background-color: #f44336;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+
+.closeButton {
+    background-color: #f44336;
+}
+
+.closeButton:hover {
+    background-color: #d32f2f;
+}
+
+.confirmOrderButton {
+    background-color: #1c9722;
+}
+
+.confirmOrderButton:hover {
+    background-color: #52ed73;
+}
+
+.closeIcon {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;               
+    background-color: #f44336;  
+    width: 32px;                
+    height: 32px;
+    text-align: center;
+    line-height: 32px;          
+    border-radius: 5%;         
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.3s ease;
+}
+
+.closeIcon:hover {
+    background-color: #d32f2f; 
+}
+
+
+.checkoutSection h1,
+.checkoutSection p {
+    text-align: center;
+    margin: 5px 0;
+}
+
+.delete-btn {
+  background-color: rgb(249, 63, 63);
+  color: black;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 16px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.delete-btn:hover {
+  background-color: rgb(251, 95, 95);
+}
+
+.delete-btn i {
+  pointer-events: none; 
+}

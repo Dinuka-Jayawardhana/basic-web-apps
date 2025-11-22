@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="order.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">MOS Burgers</div>
+            <ul class="nav-links">
+                <li><a class="active" href="login.html">Home</a></li>
+                <li><a href="store.html">Store Management</a></li>
+                <li><a href="order.html">Order Management</a></li>
+                <li><a href="customer.html">Customer Management</a></li>
+            </ul>
+
+        
+
+            <div class="search-container">
+                <input type="text" placeholder="Search your food..." class="search-input" id="search-bar-text">
+                
+            </div>
+            <button class="search-button" id="btnSearch" onclick="searchTable()"><i class="fa fa-search"></i> Search</button>
+        </nav>
+    </header>
+
+    <div class="table-wrapper">
+        <table id="orderTable" border="0" class="orderTbl">
+        </table>
+    </div>
+    
+    <script src="order.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</body>
+</html>

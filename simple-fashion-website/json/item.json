@@ -1,0 +1,144 @@
+[
+
+        {
+            "id": 1,
+            "title": "T-Shirt",
+            "img":"img/T-shirt.jpg",
+            "price": 1450.00,
+            "description": "100% cotton, machine washable"
+        },
+        {
+            "id": 2,
+            "title": "Jeans",
+            "img":"img/Jean.jpg",
+            "price": 3200.50,
+            "description": "Slim fit, stretchable fabric"
+        },
+        {
+            "id": 3,
+            "title": "Jacket",
+            "img":"img/Jacket.jpg",
+            "price": 5800.00,
+            "description": "Water-resistant with hood"
+        },
+        {
+            "id": 4,
+            "title": "Shirt",
+            "img":"img/Shirt.jpg",
+            "price": 2100.00,
+            "description": "Formal wear, wrinkle-free"
+        },
+        {
+            "id": 5,
+            "title": "Sweater",
+            "img":"img/Sweater.jpg",
+            "price": 2750.75,
+            "description": "Wool blend, warm and soft"
+        },
+        {
+            "id": 6,
+            "title": "Shorts",
+            "img":"img/Shorts.jpg",
+            "price": 1800.00,
+            "description": "Casual, elastic waistband"
+        },
+        {
+            "id": 7,
+            "title": "Skirt",
+            "img":"img/Skirt.jpg",
+            "price": 2200.00,
+            "description": "Knee-length, pleated design"
+        },
+        {
+            "id": 8,
+            "title": "Dress",
+            "img":"img/Dress.png",
+            "price": 4500.00,
+            "description": "Evening wear, lace details"
+        },
+        {
+            "id": 9,
+            "title": "Blazer",
+            "img":"img/Blazer.jpeg",
+            "price": 6300.00,
+            "description": "Classic fit, suitable for office"
+        },
+        {
+            "id": 10,
+            "title": "Track Pants",
+            "img":"img/Track_Pants.jpg",
+            "price": 1900.00,
+            "description": "Stretchy, moisture-wicking fabric"
+        },
+        {
+            "id": 11,
+            "title": "Hoodie",
+            "img":"img/Hoodie.jpg",
+            "price": 2500.00,
+            "description": "Fleece-lined, front pocket"
+        },
+        {
+            "id": 12,
+            "title": "Cap",
+            "img":"img/Cap.jpg",
+            "price": 900.00,
+            "description": "Adjustable strap, breathable"
+        },
+        {
+            "id": 13,
+            "title": "Scarf",
+            "img":"img/Scarf.jpg",
+            "price": 800.00,
+            "description": "Lightweight, perfect for layering"
+        },
+        {
+            "id": 14,
+            "title": "Socks",
+            "img":"img/Socks.jpg",
+            "price": 950.00,
+            "description": "Cotton blend, ankle length"
+        },
+        {
+            "id": 15,
+            "title": "Leggings",
+            "img":"img/Leggings.jpg",
+            "price": 1650.00,
+            "description": "Comfort fit, high waist"
+        },
+        {
+            "id": 16,
+            "title": "Tank Top",
+            "img":"img/Tank Top.jpeg",
+            "price": 1100.00,
+            "description": "Sleeveless, breathable fabric"
+        },
+        {
+            "id": 17,
+            "title": "Kurta",
+            "img":"img/Kurta.jpg",
+            "price": 2800.00,
+            "description": "Traditional wear, embroidered"
+        },
+        {
+            "id": 18,
+            "title": "Pajamas",
+            "img":"img/Pajamas.jpg",
+            "price": 1750.00,
+            "description": "Soft cotton, relaxed fit"
+        },
+        {
+            "id": 19,
+            "title": "Gloves",
+            "img":"img/Gloves.jpeg",
+            "price": 1200.00,
+            "description": "Knitted, touch-screen compatible"
+        },
+        {
+            "id": 20,
+            "title": "Belt",
+            "img":"img/Belt.jpeg",
+            "price": 1400.00,
+            "description": "Leather, adjustable size"
+        }
+    
+]

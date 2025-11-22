@@ -1,0 +1,212 @@
+
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #333;
+  padding: 0 20px;
+  height: 60px;
+
+  position: fixed;   
+  top: 0;            
+  left: 0;
+  right: 0;
+  z-index: 9999;     
+}
+
+.logo {
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  margin: 0 10px;
+}
+
+.nav-links a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.nav-links a:hover {
+  background-color: #04AA6D;
+}
+
+.active {
+  background-color: #04AA6D;
+}
+
+
+
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto; 
+    margin-right: 20px; 
+}
+
+.search-input {
+    width: 230px;
+    padding: 8px 15px;
+    border: 2px solid #04AA6D;
+    border-radius: 30px;
+    outline: none;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.search-input:focus {
+    border-color: #2ecc71;
+    background-color: #f0fdf4;
+}
+
+.search-button {
+    padding: 8px 20px;
+    border-radius: 30px;
+    background-color: #04AA6D;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-right: 30px; 
+}
+
+
+.search-button:hover {
+    background-color: #2ecc71;
+}
+
+.search-button i {
+    margin-right: 8px;
+}
+
+
+
+.table-container {
+    border-collapse: collapse;
+    margin: 100px 0;
+    font-size: 20px;
+    text-align: left;
+    height: 200px;
+}
+
+
+.tblTopic{
+    background-color: #9fa99f;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+.customerTbl{
+  border-collapse: collapse;
+}
+.customerTbl, 
+.customerTbl th, 
+.customerTbl td {
+    border: 2px solid black;
+}
+
+.customerTbl tr:nth-child(even) {
+    background-color: #f7ebeb;
+}
+
+.customerTbl tr:hover {
+    background-color: #f1f1f1;
+    cursor: pointer;
+}
+
+.btnUpdate, .btnDelete {
+    display: inline-flex;             
+    align-items: center;             
+    border: none;                    
+    padding: 8px 12px;               
+    cursor: pointer;                 
+    border-radius: 4px;              
+    font-size: 14px;                 
+    color: white;                    
+    margin-right: 5px;               
+    white-space: nowrap;             
+}
+
+.btnUpdate {
+    background-color: #4CAF50;       
+}
+
+.btnUpdate:hover {
+    background-color: #45a049;       
+}
+
+.btnDelete {
+    background-color: #f44336;       
+}
+
+.btnDelete:hover {
+    background-color: #d32f2f;       
+}
+
+.btnUpdate i, .btnDelete i {
+    margin-left: 5px;   
+    font-size: 16px;    
+}
+
+.img-box {
+    position: absolute;
+    top: 80px;
+    left: 750px;
+    width: 700px;
+    height: 600px;
+    border: 2px solid #3498db;
+    background-color: #ecf0f1;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    overflow: hidden; 
+}
+
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    border-radius: 12px;
+}
+
+.CustomerSummaryReporBTN {
+    position: fixed;
+    top: 640px;
+    left: 260px;
+    background-color: #4CAF50;       
+    color: white;                    
+    padding: 10px 20px;              
+    border: none;                    
+    border-radius: 5px;              
+    cursor: pointer;                 
+    font-size: 16px;                 
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2); 
+}
+
+.CustomerSummaryReporBTN:hover {
+    background-color: #45a049;       
+}

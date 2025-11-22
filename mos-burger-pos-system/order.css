@@ -1,0 +1,135 @@
+body {
+  background-color: #2281a3;
+}
+
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #333;
+  padding: 0 20px;
+  height: 60px;
+  position: fixed;   
+  top: 0;            
+  left: 0;
+  right: 0;
+  z-index: 9999;     
+}
+
+.logo {
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  margin: 0 10px;
+}
+
+.nav-links a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.nav-links a:hover {
+  background-color: #04AA6D;
+}
+
+.active {
+  background-color: #04AA6D;
+}
+
+
+
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto; 
+    margin-right: 20px; 
+}
+
+.search-input {
+    width: 230px;
+    padding: 8px 15px;
+    border: 2px solid #04AA6D;
+    border-radius: 30px;
+    outline: none;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.search-input:focus {
+    border-color: #2ecc71;
+    background-color: #f0fdf4;
+}
+
+.search-button {
+    padding: 8px 20px;
+    border-radius: 30px;
+    background-color: #04AA6D;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-right: 30px; 
+}
+
+
+.search-button:hover {
+    background-color: #2ecc71;
+}
+
+.search-button i {
+    margin-right: 8px;
+}
+
+.table-wrapper {
+    display: flex;
+    justify-content: center; 
+    margin-top: 100px;
+}
+
+.orderTbl{
+  border-collapse: collapse;
+}
+.orderTbl, 
+.orderTbl th, 
+.orderTbl td {
+    border: 2px solid black;
+}
+.tblTopic{
+    background-color: #9fa99f;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.orderTbl tr:nth-child(even) {
+    background-color: #f7ebeb;
+}
+.orderTbl tr:nth-child(odd) {
+    background-color: #f4e1b7;
+}
+
+.orderTbl tr:hover {
+    background-color: #f1f1f1;
+    cursor: pointer;
+}
+
+

@@ -1,0 +1,60 @@
+body {
+    background-color: #121212;
+    color: #e6edf3;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #58a6ff;
+    margin-bottom: 30px;
+}
+
+#txtSearch {
+    background-color: #ffffff;
+    color: #000000;
+    border: 1px solid #444;
+    border-radius: 5px;
+    padding: 6px 10px;
+}
+
+#txtSearch:focus {
+    border-color: #0d6efd;
+    outline: none;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+#countryList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.country-card {
+    background-color: #1e1e1e;
+    color: #e6edf3;
+    width: 200px;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+}
+
+.country-card img {
+    width: auto;
+    max-width: 100px;
+    height: 60px;
+    display: block;
+    margin: 0 auto 10px auto;
+    border-radius: 5px;
+}
+
+.modal-content {
+    background-color: #4b4848;
+    color: #e6edf3;
+}
